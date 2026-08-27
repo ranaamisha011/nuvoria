@@ -1,0 +1,127 @@
+.card{
+
+background:white;
+
+border-radius:28px;
+
+overflow:hidden;
+
+box-shadow:0 15px 40px rgba(0,0,0,.07);
+
+transition:.35s;
+
+position:relative;
+
+}
+
+/* .card:hover{
+
+transform:translateY(-10px);
+
+} */
+
+.image{
+
+height:240px;
+
+background-size:cover;
+
+background-position:center;
+
+transition:.4s;
+
+}
+
+.card:hover .image{
+
+transform:scale(1.05);
+
+}
+
+.icon{
+
+width:70px;
+
+height:70px;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+position:absolute;
+
+top:205px;
+
+left:25px;
+
+/* border:6px solid white; */
+
+}
+
+.icon i{
+
+font-size:26px;
+
+color:#FF7A2F;
+
+}
+
+.body{
+
+padding:55px 25px 25px;
+
+}
+
+.body h3{
+
+font-size:25px;
+
+margin-bottom:15px;
+
+color:#222;
+font-weight: 600;
+
+}
+
+.body p{
+
+line-height:30px;
+
+color:#666;
+font-weight: 500;
+
+margin-bottom:25px;
+
+}
+
+.body button{
+
+background:none;
+
+border:none;
+
+color:#FF7A2F;
+
+font-weight:700;
+
+cursor:pointer;
+
+display:flex;
+
+align-items:center;
+
+gap:10px;
+
+font-size:16px;
+
+}
+
+.body button:hover{
+
+gap:18px;
+
+}

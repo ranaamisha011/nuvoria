@@ -1,0 +1,38 @@
+.search{
+
+margin:20px auto 60px;
+
+display:flex;
+
+align-items:center;
+
+background:white;
+
+padding:18px 24px;
+
+border-radius:50px;
+
+box-shadow:0 8px 25px rgba(0,0,0,.05);
+
+max-width:900px;
+
+}
+
+.search input{
+
+flex:1;
+
+border:none;
+
+outline:none;
+
+font-size:16px;
+
+padding-left:15px;
+
+}
+
+.search i{
+    color:#999;
+    font-size:18px;
+}

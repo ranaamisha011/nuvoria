@@ -1,0 +1,13 @@
+.seperatesection {
+    margin: 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.safetyAndStep {
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    display: grid;
+    margin: 0 30px 30px 30px;
+}

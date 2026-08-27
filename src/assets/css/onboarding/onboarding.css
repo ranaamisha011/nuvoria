@@ -1,0 +1,171 @@
+.onboarding{
+
+height:100vh;
+
+background:#FFF8F4;
+
+overflow:hidden;
+
+display:flex;
+
+flex-direction:column;
+
+}
+
+.onboardinggrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.skip {
+    padding: 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.skip button {
+
+    background: none;
+
+    border: none;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    color: #999;
+
+}
+
+.slider {
+
+    display: flex;
+
+    flex: 1;
+
+}
+
+.slide {
+
+    min-width: 100%;
+
+    padding: 0 30px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+}
+
+.imageSection {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imageSection img {
+    width:90%;
+}
+
+.slide h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #252525;
+    margin-top: 20px;
+}
+
+.slide p {
+    margin-top:20px;
+    font-size:17px;
+    line-height:30px;
+    color:#777;
+    padding: 0 95px;
+}
+
+.bottom {
+    padding:40px 30px;
+}
+
+.dots {
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:35px;
+}
+
+.dots span {
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#ddd;
+    transition:.3s;
+}
+
+.dots .active {
+    background:#FF7A2F;
+    width:34px;
+    border-radius:20px;
+}
+
+.primaryBtn {
+    width:40%;
+    height:58px;
+    border:none;
+    border-radius:40px;
+    background:#FF7A2F;
+    color:white;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.primaryBtn:hover {
+    background: #f26b1f;
+    transform: translateY(-2px);
+}
+
+@media(max-width:922px){
+
+.slide p {
+    font-size:16px;
+    padding: 10px;
+}
+
+.onboardinggrid {
+        grid-template-columns: repeat(1, 1fr);
+
+}
+
+.primaryBtn {
+    width:60%;
+}
+
+}
+
+@media(max-width:768px){
+
+.slide h1{
+
+font-size:28px;
+
+}
+
+.slide p {
+    font-size:15px;
+    padding: 10px;
+}
+
+.primaryBtn {
+    width:80%;
+}
+
+}

@@ -1,0 +1,41 @@
+.results {
+  max-width: 1400px;
+
+  margin: auto;
+
+  padding: 0 36px;
+
+  display: grid;
+
+  grid-template-columns:
+    250px
+    minmax(0, 1fr);
+
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+
+  .results {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+}
+
+@media (max-width: 800px) {
+
+  .results {
+    grid-template-columns: 1fr;
+
+    padding: 0 22px;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .results {
+    padding: 0 16px;
+  }
+
+}

@@ -1,0 +1,130 @@
+.section {
+  padding: 23px 25px;
+  background: white;
+  border-radius: 20px;
+  box-shadow:
+    0 7px 25px rgba(60, 30, 15, 0.05);
+}
+
+
+.steps > h2 {
+  margin: 0 0 20px;
+
+  color: #172238;
+
+  font-size: 23px;
+}
+
+
+.steps > h2 span {
+  color: #f56620;
+}
+
+
+.steps {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, 1fr);
+
+  gap: 30px;
+}
+
+
+.step {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+}
+
+
+.icon {
+  min-width: 58px;
+  height: 58px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #fff0e5;
+
+  color: #f56620;
+}
+
+
+.number {
+  position: absolute;
+
+  left: 40px;
+  top: 45px;
+
+  width: 21px;
+  height: 21px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #f56620;
+
+  color: white;
+
+  font-size: 9px;
+}
+
+
+.stepContent h3 {
+  margin: 0 0 4px;
+
+  font-size: 14px;
+
+  color: #202020;
+}
+
+
+.stepContent p {
+  margin: 0;
+
+  color: #666;
+
+  font-size: 11px;
+
+  line-height: 1.45;
+}
+
+
+@media (max-width: 700px) {
+
+  .section {
+    width: calc(100% - 36px);
+
+    padding: 20px;
+
+    border-radius: 17px;
+  }
+
+
+  .section > h2 {
+    text-align: center;
+
+    font-size: 19px;
+  }
+
+
+  .steps {
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+  }
+
+}

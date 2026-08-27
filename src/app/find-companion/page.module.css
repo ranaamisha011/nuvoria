@@ -1,0 +1,182 @@
+.page {
+  min-height: 100vh;
+
+  background:
+    radial-gradient(
+      circle at 15% 10%,
+      rgba(255, 239, 228, 0.45),
+      transparent 25%
+    ),
+    #fbfcfe;
+
+  margin-top: 100px;
+}
+
+.heroHeader {
+  max-width: 1400px;
+
+  margin: auto;
+
+  padding:
+    30px
+    36px
+    20px;
+}
+
+.headingRow {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headingRow h1 {
+  font-size: 33px;
+  line-height: 1.15;
+  color: #182238;
+  letter-spacing: -0.8px;
+}
+
+.headingRow p {
+  margin-top: 8px;
+  color: #697283;
+  font-size: 16px;
+}
+
+.verifiedBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  background: #ffffff;
+  border: 1px solid #edf0f3;
+  border-radius: 11px;
+  box-shadow: 0 5px 20px rgba(31, 42, 55, 0.04);
+}
+
+.verifiedIcon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #e8f8ec;
+  color: #27a454;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.verifiedBox span {
+  display: block;
+  font-size: 14px;
+  color: #737c8b;
+  margin-bottom: 3px;
+}
+
+.verifiedBox strong {
+  display: block;
+  font-size: 13px;
+  color: #263044;
+}
+
+/* Search */
+
+.searchSection {
+  max-width: 1400px;
+
+  margin: auto;
+
+  padding: 0 36px 25px;
+}
+
+/* Results */
+
+.results {
+  max-width: 1400px;
+
+  margin: auto;
+
+  padding: 0 36px;
+
+  display: grid;
+
+  grid-template-columns:
+    250px
+    minmax(0, 1fr);
+
+  gap: 18px;
+}
+
+/* Trust */
+
+.trustSection {
+  max-width: 1400px;
+
+  margin: 30px auto 0;
+
+  padding: 0 36px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+
+  .results {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+  .headingRow h1 {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 800px) {
+
+  .heroHeader {
+    padding: 25px 22px 18px;
+  }
+
+  .searchSection {
+    padding: 0 22px 20px;
+  }
+
+  .results {
+    grid-template-columns: 1fr;
+
+    padding: 0 22px;
+  }
+
+  .verifiedBox {
+    display: none;
+  }
+
+  .trustSection {
+    padding: 0 22px;
+  }
+}
+
+@media (max-width: 500px) {
+
+  .heroHeader {
+    padding: 20px 16px 15px;
+  }
+
+  .searchSection {
+    padding: 0 16px 18px;
+  }
+
+  .results {
+    padding: 0 16px;
+  }
+
+  .headingRow h1 {
+    font-size: 25px;
+  }
+
+  .headingRow p {
+    font-size: 12px;
+  }
+
+  .trustSection {
+    padding: 0 16px;
+  }
+}

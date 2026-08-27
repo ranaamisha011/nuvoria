@@ -1,0 +1,170 @@
+.sidebar {
+  width: 100%;
+  padding: 20px 18px;
+  background: #ffffff;
+  border: 1px solid #edf0f3;
+  border-radius: 14px;
+  box-shadow:
+    0 7px 22px rgba(
+      30,
+      42,
+      58,
+      0.05
+    );
+  position: sticky;
+  top: 95px;
+  height: fit-content;
+}
+
+.filterHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.filterHeader h3 {
+  font-size: 20px;
+  color: #202a3c;
+}
+
+.filterHeader button {
+  border: none;
+  background: transparent;
+  color: #1477ff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.section {
+  padding: 16px 0;
+  border-top: 1px solid #eef0f3;
+}
+
+.sectionTitle {
+  width: 100%;
+  border: none;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  color: #283247;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.sectionTitle i {
+  font-size: 11px;
+}
+
+.options {
+  margin-top: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.options label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 13px;
+  color: #424b5b;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.options input {
+  margin-top: 1px;
+  accent-color: #ff671f;
+  cursor: pointer;
+}
+
+.label {
+  display: block;
+  margin-bottom: 10px;
+  color: #30394a;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.radioGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.radioGroup label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #4c5565;
+  cursor: pointer;
+}
+
+.radioGroup input {
+  accent-color: #ff671f;
+}
+
+.select {
+  width: 100%;
+  height: 39px;
+  padding: 0 10px;
+  background: #ffffff;
+  border: 1px solid #dfe3e8;
+  border-radius: 8px;
+  color: #454e5e;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.select:focus {
+  border-color: #ff671f;
+}
+
+.priceRange {
+  width: 100%;
+  accent-color: #ff671f;
+  cursor: pointer;
+}
+
+.priceValues {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 5px;
+  font-size: 13px;
+  color: #7b8491;
+}
+
+.priceValues strong {
+  color: #ff671f;
+}
+
+.clearButton {
+  width: 100%;
+  height: 39px;
+  margin-top: 5px;
+  border: 1px solid #cfd4db;
+  border-radius: 8px;
+  background: white;
+  color: #444d5c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.clearButton:hover {
+  border-color: #ff671f;
+  color: #ff671f;
+}
+
+@media (max-width: 800px) {
+
+  .sidebar {
+    position: static;
+  }
+
+}

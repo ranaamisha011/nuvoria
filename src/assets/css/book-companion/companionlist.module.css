@@ -1,0 +1,146 @@
+.container {
+  min-width: 0;
+}
+
+.header {
+  min-height: 59px;
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #edf0f3;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.header h3 {
+  font-size: 15px;
+  color: #3c4657;
+}
+
+.sort {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #555e6c;
+}
+
+.sort select {
+  height: 35px;
+  padding: 0 30px 0 11px;
+  border: 1px solid #dfe3e8;
+  border-radius: 8px;
+  background: white;
+  color: #3d4656;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.sort select:focus {
+  border-color: #ff671f;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 11px;
+  padding-top: 11px;
+}
+
+/* EMPTY */
+
+.empty {
+  min-height: 300px;
+  margin-top: 12px;
+  background: white;
+  border: 1px solid #edf0f3;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.emptyIcon {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 15px;
+  border-radius: 50%;
+  background: #fff1e9;
+  color: #ff671f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.empty h3 {
+  font-size: 16px;
+  color: #273145;
+}
+
+.empty p {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #7c8491;
+}
+
+/* PAGINATION */
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 28px 0;
+}
+
+.pagination button {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #e0e4e9;
+  background: white;
+  border-radius: 50%;
+  font-size: 11px;
+  color: #5b6472;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.pagination button:hover:not(:disabled) {
+  border-color: #ff671f;
+  color: #ff671f;
+}
+
+.pagination button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pagination .active {
+  background: #ff671f;
+  color: white;
+  border-color: #ff671f;
+}
+
+@media (max-width: 600px) {
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .sort {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .sort select {
+    flex: 1;
+  }
+
+}

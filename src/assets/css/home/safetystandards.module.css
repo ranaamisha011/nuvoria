@@ -1,0 +1,187 @@
+.safetyCard {
+  width: 100%;
+  max-width: 1088px;
+  margin: 0 auto;
+  padding: 25px 28px;
+  background: #ffffff;
+  border: 2px solid #fff2e9;
+  border-radius: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 3px 12px rgba(255, 122, 47, 0.03);
+}
+
+/* Heading */
+
+.safetyCard h2 {
+  margin: 0 0 25px;
+  color: #151515;
+  font-size: 23px;
+  line-height: 1.2;
+}
+
+/* Items */
+
+.items {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  align-items: start;
+  margin-bottom: 30px;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Icon */
+
+.iconCircle {
+  width: 50px;
+  height: 50px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 10px;
+
+  background: #f5f7e9;
+
+  color: #64734a;
+
+  font-size: 20px;
+}
+
+.itemText {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  color: #151515;
+
+  font-size: 13px;
+
+  font-weight: 500;
+
+  line-height: 1.45;
+}
+
+/* Button */
+
+.button {
+  width: 355px;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #ffffff;
+  border: 2px solid #ffcba9;
+  border-radius: 12px;
+  color: #262626;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.button i {
+  font-size: 20px;
+
+  color: #222;
+
+  transition: transform 0.25s ease;
+}
+
+.button:hover {
+  border-color: #ff7a2f;
+
+  background: #fffaf6;
+}
+
+.button:hover i {
+  transform: translateX(4px);
+}
+
+/* Tablet */
+
+@media (max-width: 800px) {
+  .safetyCard {
+    padding: 25px;
+  }
+
+  .items {
+    grid-template-columns: repeat(2, 1fr);
+
+    row-gap: 25px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 500px) {
+  .safetyCard {
+    margin: 35px 15px;
+
+    width: auto;
+
+    padding: 24px 18px;
+
+    border-radius: 18px;
+  }
+
+  .safetyCard h2 {
+    font-size: 21px;
+
+    margin-bottom: 25px;
+  }
+
+  .items {
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 25px 10px;
+  }
+
+  .iconCircle {
+    width: 50px;
+    height: 50px;
+
+    font-size: 19px;
+  }
+
+  .itemText {
+    font-size: 12px;
+  }
+
+  .button {
+    width: 100%;
+
+    min-height: 52px;
+
+    font-size: 13px;
+  }
+
+  .button i {
+    font-size: 17px;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 350px) {
+  .items {
+    gap: 20px 5px;
+  }
+
+  .itemText {
+    font-size: 11px;
+  }
+}
